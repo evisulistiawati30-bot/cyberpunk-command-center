@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk Task Command Center</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>⚡ CYBERPUNK TASK COMMAND CENTER ⚡</h1>
+        <p>System Status: <span id="syncStatus" style="color: #00f0ff;">ONLINE</span> | Operator: Evi</p>
+    </header>
+
+    <div class="command-box">
+        <h3>⌨️ INJECT NEW TRANSMISSION (TAMBAH TUGAS)</h3>
+        <form id="taskForm">
+            <input type="text" id="taskInput" placeholder="Masukkan enkripsi tugas baru..." required>
+            <button type="submit" class="btn-cyan">INJECT DATA</button>
+        </form>
+    </div>
+
+    <div class="filter-container">
+        <button class="filter-btn active" onclick="gantiFilter('all')">ALL MISSIONS</button>
+        <button class="filter-btn" onclick="gantiFilter('active')">ACTIVE OPS</button>
+        <button class="filter-btn" onclick="gantiFilter('completed')">COMPLETED</button>
+    </div>
+
+    <h2>📡 ACTIVE HUD TRANSMISSIONS</h2>
+    <ul id="taskList" class="task-list">
+        </ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

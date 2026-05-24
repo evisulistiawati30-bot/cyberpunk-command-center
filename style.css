@@ -1,0 +1,129 @@
+body {
+    background-color: #050508;
+    color: #cbd5e1;
+    font-family: 'Courier New', Courier, monospace;
+    padding: 30px;
+}
+header {
+    text-align: center;
+    border-bottom: 2px dashed #ff00ff;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+}
+header h1 {
+    color: #00f0ff;
+    text-shadow: 0 0 15px rgba(0, 240, 255, 0.6);
+    letter-spacing: 2px;
+}
+
+/* PANEL INPUT COMMAND */
+.command-box {
+    background-color: #0a0b10;
+    border: 1px solid #00f0ff;
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.2);
+    padding: 20px;
+    margin-bottom: 30px;
+}
+.command-box h3 {
+    margin-top: 0;
+    color: #ff00ff;
+}
+#taskForm {
+    display: flex;
+    gap: 15px;
+}
+#taskInput {
+    flex: 1;
+    background-color: #12131a;
+    border: 1px solid #ff00ff;
+    color: #00f0ff;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+#taskInput:focus {
+    outline: none;
+    box-shadow: 0 0 8px #ff00ff;
+}
+
+/* TOMBOL STYLE */
+button {
+    font-family: inherit;
+    cursor: pointer;
+    font-weight: bold;
+}
+.btn-cyan {
+    background-color: #00f0ff;
+    color: #050508;
+    border: none;
+    padding: 0 25px;
+    box-shadow: 0 0 10px rgba(0, 240, 255, 0.4);
+}
+.btn-cyan:hover {
+    background-color: #00b8ff;
+}
+
+/* GRID FILTER CONTROLLER */
+.filter-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+.filter-btn {
+    background-color: transparent;
+    border: 1px solid #475569;
+    color: #94a3b8;
+    padding: 10px 20px;
+}
+.filter-btn:hover {
+    border-color: #00f0ff;
+    color: #00f0ff;
+}
+.filter-btn.active {
+    background-color: rgba(0, 240, 255, 0.1);
+    border-color: #00f0ff;
+    color: #00f0ff;
+    box-shadow: 0 0 8px rgba(0, 240, 255, 0.3);
+}
+
+/* DAFTAR TUGAS (LIST HUD) */
+.task-list {
+    list-style: none;
+    padding: 0;
+}
+.task-item {
+    background-color: #0a0b10;
+    border: 1px solid #334155;
+    padding: 15px;
+    margin-bottom: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+.task-item.completed {
+    border-color: rgba(255, 0, 255, 0.3);
+    background-color: rgba(255, 0, 255, 0.02);
+}
+.task-text {
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+.task-item.completed .task-text {
+    text-decoration: line-through;
+    color: #64748b;
+}
+
+/* TOMBOL AKSI TRASH */
+.btn-trash {
+    background-color: transparent;
+    border: 1px solid #ef4444;
+    color: #ef4444;
+    padding: 6px 12px;
+}
+.btn-trash:hover {
+    background-color: #ef4444;
+    color: #fff;
+    box-shadow: 0 0 8px #ef4444;
+}
+
